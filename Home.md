@@ -6,6 +6,8 @@
 
 **Members:** Allen Nian, Dinith Wannigama, Hong Shi, Michelle Tan, Richard Ng & Vanessa Ciputra
 
+**Team Leader:** Allen Nian
+
 ---
 
 
