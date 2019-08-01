@@ -1,5 +1,4 @@
-## Meeting 1: 24/07/19 ###
----
+# Meeting 1: 24/07/19 ###
 
 Meeting #1
 * Introductions
