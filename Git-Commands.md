@@ -3,5 +3,7 @@
 
 ## To push your new branch to GitHub
 `git add .`
+
 `git commit -m "<message>"`
+
 `git push -u origin **<name of branch>**`
