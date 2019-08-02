@@ -1,2 +1,2 @@
 # Branch Names
-feature/<description of feature>
+feature/\<description of feature>
