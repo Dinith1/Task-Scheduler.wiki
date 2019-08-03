@@ -1,2 +1,2 @@
 # Branch Names
-feature/\<description of feature>
+- `feature/*<feature name>*`
