@@ -7,3 +7,14 @@
 `git commit -m "<message>"`
 
 `git push -u origin **<name of branch>**`
+
+## BEFORE merging your `feature branch` into `premaster`
+`git checkout **<feature branch>**` (if you aren't already on it)`
+
+`git merge premaster`
+
+`git add .`
+
+`git commit -m "merged premaster into <feature>"`
+
+`git push`
