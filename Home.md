@@ -4,7 +4,8 @@
 
 - **Team Name:** `MV-HARD`
 
-- **Members:** `Allen Nian`, `Dinith Wannigama`, `Hong Shi`, `Michelle Tan`, `Richard Ng` & `Vanessa Ciputra`
+- **Members:** `Allen Nian`, `Dinith Wannigama`, `Hong Shi`, 
+`Michelle Tan`, `Richard Ng` & `Vanessa Ciputra`
 
 - **Team Leader:** `Allen Nian`
 ---
