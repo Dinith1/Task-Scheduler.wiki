@@ -14,6 +14,7 @@
 `git checkout **<feature branch>**` (if you aren't already on it)`
 
 `git merge premaster`
+  - Fix merge conflicts if required.
 
 `git add .`
 
