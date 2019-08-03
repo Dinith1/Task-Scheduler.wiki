@@ -1,4 +1,4 @@
-# SOFTENG 306 Project 1
+# Our Team 🐶
 
 - **Group Number:** `4`
 
