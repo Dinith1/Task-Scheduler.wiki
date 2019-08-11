@@ -16,6 +16,9 @@
 - Taking into consideration if the input file was unordered
 
 ## Scheduling onto Processors
+- Implemented using a Greedy Algorithm
+- Algorithm schedules nodes onto each processor according to the finishing times of the processors
+- Scheduling also takes into account the communication links when calculating the cost in the Processor class 
 
 ## Command Line
 
