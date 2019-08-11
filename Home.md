@@ -6,7 +6,8 @@ Welcome to the SE306.Project1 wiki!
 
 - **Team Name:** `MV-HARD`
 
-- **Members:** 
+- **Members:**
+
 | Name | UPI | ID no. |
 |---|---|---|
 | Allen Nian | ania716 | 958920712 |
@@ -15,6 +16,7 @@ Welcome to the SE306.Project1 wiki!
 | Michelle Tan | mtan264 | 186674282 |
 | Richard Ng | rng448 | 169182120 |
 | Vanessa Ciputra | vcip451 | 804079209 |
+
 
 - **Team Leader:** `Allen Nian`
 ---
