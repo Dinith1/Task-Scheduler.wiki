@@ -1,5 +1,9 @@
 # Design Decisions
 
+Reading Input File
+
+Output File
+
 Node and Edge Classes
 - Created these objects to represent tasks to be scheduled
 - Didn't include start and end times for nodes as the Processor concerns these
@@ -8,13 +12,25 @@ Greedy Algorithm
 - Used a greedy algorithm as Milestone 1 required a valid schedule, not an optimal schedule
 - Easier to conceptually understand while solidifying our understanding of parallelisation
 
+Dependencies
+- Taking into consideration if the input file was unordered
+
+Scheduling onto Processors
+
 Command Line
 
 # Development Findings
 
-Improve Task Management
+Code Quality
+- Including coding standards, comments, documentation, testing
+- When writing methods, write Javadoc comments about the method to ensure other team members have clear understanding of code
+- Ideally, want self commenting code but use in-line commenting where some areas are unclear (don't want redundant comments)
+- Testing was done on a variety of machines across the team: Windows and Linux
+
+Project Management Performance
 - Difficult to keep track of messages/status of tasks in Facebook Messenger
 - Aiming to utilise Github Project Board more to keep track of bugs and PRs
 
-
-
+Compliance with Waterfall Model Development Process
+- Our feedback for our Project Plan was we did not include an essential part of the Waterfall Model: Design phase
+- This was left out by mistake, however, we created a detailed design of our objects and algorithm before implementing
