@@ -15,10 +15,22 @@
 ## Dependencies
 - Taking into consideration if the input file was unordered
 
-## Scheduling onto Processors
+## Processors
+- Design decision to create own Processor class that represents one Processor 
+- Abstracted from all other classes to keep it loosely coupled
+- Encapsulates start and end times into two Hashmaps. We weighed the advantages and disadvantages of having either one Hashmap with an array, or separate hashmaps. Decided that two hashmaps has better abstraction and ease of access although less compact, more readable.
+- AddToSchedule method considers communication costs and ensures that the node is scheduled AFTER the last scheduled parent + communication costs
+- Individual Processor object encapsulates all the logic that a single processor needs to schedule an incoming node (handled by Scheduling, this is where I'll pass over to Hong)
+
+
+
+## Scheduling 
 - Implemented using a Greedy Algorithm
-- Algorithm schedules nodes onto each processor according to the finishing times of the processors
-- Scheduling also takes into account the communication links when calculating the cost in the Processor class 
+- Algorithm schedules nodes onto each processor according to the finishing times of the processors -> EARLIEST FINISHING COST OF PROCESSORS
+- Scheduling follows the user input of `<NUMBER-OF-PROCESSORS>` to create `<NUMBER-OF-PROCESSORS>` Processor objects for the algorithm
+- [Talk about how and why you used comparator to iterate]
+- Scheduling encapsulates the overall logic of reading inputs, choosing a processor and calling Processors to do the logic
+- One-way association(???) logic (like in UML diagram) 
 
 ## Command Line
 
