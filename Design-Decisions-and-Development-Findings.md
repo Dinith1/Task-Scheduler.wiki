@@ -19,7 +19,7 @@
 - Found that when scheduling, we needed to consider if a task was dependent on another task being scheduled
 - Led us to create helper methods such as addToSchedule within the input reader to create a list of tasks to be scheduled in order so no dependencies would be violated
 - Decided to use an arrayList over a Queue as this allows us to access tasks more quickly (O(1) vs O(n))
-- Lists and arrayLists also have more functionality in Java
+- Lists and arrayLists also have more functionality in Java (can iterate through more easily)
 
 ## Processors
 - Design decision to create own Processor class that represents one Processor 
