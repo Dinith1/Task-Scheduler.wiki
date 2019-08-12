@@ -42,9 +42,9 @@
 - Implemented using a Greedy Algorithm
 - Algorithm schedules nodes onto each processor according to the finishing times of the processors -> EARLIEST FINISHING COST OF PROCESSORS
 - Scheduling follows the user input of `<NUMBER-OF-PROCESSORS>` to create `<NUMBER-OF-PROCESSORS>` Processor objects for the algorithm
-- [Talk about how and why you used comparator to iterate]
+- Comparators were used to customise the sorting options i.e processor end times
 - Scheduling encapsulates the overall logic of reading inputs, choosing a processor and calling Processors to do the logic
-- One-way association(???) logic (like in UML diagram) 
+- Processors know about schedules however schedules do not have any information about processors therefore making it more modular
 
 ## Command Line
 - Used Google-Options library
