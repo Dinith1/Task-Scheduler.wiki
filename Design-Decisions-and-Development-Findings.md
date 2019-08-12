@@ -13,7 +13,13 @@
 - Easier to conceptually understand while solidifying our understanding of parallelisation
 
 ## Dependencies
-- Taking into consideration if the input file was unordered
+- Before receiving an email from the client (Xuyun), we decided to take into consideration if the input file was unordered
+- This means taking into account if the first node in the .dot input file was not the root of the tree
+- When designing our solution, we drew out all the examples of the .dot input files and their associated trees
+- Found that when scheduling, we needed to consider if a task was dependent on another task being scheduled
+- Led us to create helper methods such as addToSchedule within the input reader to create a list of tasks to be scheduled in order so no dependencies would be violated
+- Decided to use an arrayList over a Queue as this allows us to access tasks more quickly (O(1) vs O(n))
+- Lists and arrayLists also have more functionality in Java
 
 ## Processors
 - Design decision to create own Processor class that represents one Processor 
