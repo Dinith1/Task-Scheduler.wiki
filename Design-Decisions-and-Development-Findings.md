@@ -7,6 +7,10 @@
 - Regex is the main form of parsing and separating unwanted information
 
 ## Output File
+- Line as an inner class because no other class is ever gonna use it, more logical to embed the 'helper class'. It also increases encapsulation. It is a private class, other classes do not worry about it and can not modify it.
+- Line class handles what is to be printed to each line. Holds pointers to other classes where information needs to be printed from.
+- Also because different lines have different data types, need a class to handle the logic rather than overloading several methods. 
+- Originally thought that ordering was to be the same as the input file, so a list of line information is stored, used to print to order.
 
 ## Node and Edge Classes
 - Created these objects to represent tasks to be scheduled
