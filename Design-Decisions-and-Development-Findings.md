@@ -43,6 +43,12 @@
 - One-way association(???) logic (like in UML diagram) 
 
 ## Command Line
+- Used Google-Options library
+- Set Options (help, output file, cores, visualisation) in a new `CommandLineArguments` class that implements the `OptionsBase` class.
+  - Allowed us to add options using annotations (@Option), along with a field that stores the value of the option when entered on the command line.
+- `CommandLineArguments` class was used in the `CommandLineParser` class by an `OptionsParser` (from the library) object.
+  - `OptionsParser` then takes the user's input (as an array of `Strings`), and parses into the fields specified in the `CommandLineArguments` that we made.
+  - The fields were then referenced later in the code, namely the output file name (the cores and visualisation options are yet to be implemented).
 
 # Development Findings
 
