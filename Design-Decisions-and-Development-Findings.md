@@ -1,6 +1,9 @@
 # Design Decisions
 
 ## Reading Input File
+-Created a InputFileReader class to parse the relevant node and edge information from the .dot file into their respective objects
+-Adds each node/task into a Queue, and each edge into a ArrayList
+-Every time an edge is added, we reference the relevant nodes that edge is attached to. This allows for greater flexibility as we can see what all the outgoing or incoming edges from Node A are. 
 
 ## Output File
 
