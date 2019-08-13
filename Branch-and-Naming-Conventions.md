@@ -1,2 +1,4 @@
 # Branch Names
-- `feature/*<feature name>*`
+- `feature/*<feature-name>*`
+- `test/*<test-name>*`
+- `bug/*<bug-name>*`
