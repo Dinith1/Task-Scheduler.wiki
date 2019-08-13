@@ -20,7 +20,7 @@
 - Used a greedy algorithm as Milestone 1 required a valid schedule, not an optimal schedule
 - Easier to conceptually understand while solidifying our understanding of parallelisation
 
-## Task Dependencies
+## Ordering of Nodes
 - We decided to take into consideration if the input file was unordered
 - This means taking into account if the first node in the .dot input file was not the root of the tree
 - When designing our solution, we drew out all the examples of the .dot input files and their associated trees
