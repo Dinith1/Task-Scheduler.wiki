@@ -21,7 +21,7 @@
 - Easier to conceptually understand while solidifying our understanding of parallelisation
 
 ## Task Dependencies
-- Before receiving an email from the client (Xuyun), we decided to take into consideration if the input file was unordered
+- We decided to take into consideration if the input file was unordered
 - This means taking into account if the first node in the .dot input file was not the root of the tree
 - When designing our solution, we drew out all the examples of the .dot input files and their associated trees
 - Found that when scheduling, we needed to consider if a task was dependent on another task being scheduled
