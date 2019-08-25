@@ -1,5 +1,7 @@
 Welcome to the **MV-HARD Task Scheduler** Wiki!
 
+Details of the project are all documented within this wiki. Navigate through the wiki using the sidebar on the right!
+
 # Our Team 🐶
 
 - **Group Number:** `4`
