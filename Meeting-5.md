@@ -17,11 +17,19 @@
 - Talked about command line inputs
 - Visualisation discussion/ what libraries to use, JFoenix, GraphStream, etc
 
-## Tidbits
+## Miscellaneous
 * Perhaps going for optimal solution for basic impl would save more time in the long run
 * Make a new meeting time for next week
 * Interview Prep sometime next week
 * Code reviews via pull requests
 * Peer programming possibility
 * CLARIFY EVERYONES RESPONSIBILITIES/ROLES 
+
+## Pull Request/Pushing
+* Decided that pull requests are needed when merging one branch into another
+* premaster is the alpha/beta stage, master has to be 100% functional
+* premaster requires 3 approvals to pass
+* master requires all 6 approvals to pass
+* Pull requests help everyone improve their understanding and overall architecture of the codebase
+* Ensures nothing breaks, alongside the maven tests
 
