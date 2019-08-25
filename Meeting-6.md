@@ -1,3 +1,5 @@
+# Meeting 6: 16/08/19
+
 ### Discussion of Final Implementation
 * Realised many teams went for optimal solution rather than just a VALID solution for the basic impl
 * Decided on A* algorithm after finding papers related to the scheduling problem
