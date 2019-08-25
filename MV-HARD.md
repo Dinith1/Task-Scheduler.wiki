@@ -9,17 +9,20 @@
 - **Team Name:** `MV-HARD`
 
 - **Members:** 
-  - `Allen Nian`
-  - `Dinith Wannigama`
-  - `Hong Shi`
-  - `Michelle Tan`
-  - `Richard Ng`
-  - `Vanessa Ciputra`
 
+| Name | UPI | ID no. |
+|---|---|---|
+| Allen Nian | ania716 | 958920712 |
+| Dinith Wannigama | dwan609 | 834713594 |
+| Hong Shi | hshi952 | 314381442 |
+| Michelle Tan | mtan264 | 186674282 |
+| Richard Ng | rng448 | 169182120 |
+| Vanessa Ciputra | vcip451 | 804079209 |
 - **Team Leader:** `Allen Nian`
+
 ---
 
-#### Who's MV-HARD?
+#### Who is MV-HARD?
 MV-HARD is a team comprised of students at the University of Auckland. As of 2019 (when this project was established), all members are Part III Software Engineering students. The Task Scheduler is one component of the SOFTENG 306: Software Engineering Design course.
 
 MV-HARD is an anagram formed by each member's name, and was chosen as a team name as it perfectly encapsulated the team as well as the problem that we were consulted to solve: *NP-HARD problems*. 
@@ -32,6 +35,7 @@ MV-HARD is an anagram formed by each member's name, and was chosen as a team nam
     - **R**ichard Ng
     - **D**inith Wannigama
 
+The team at MV-HARD prioritises quality of code and efficiency of runtime to produce the most optimal solution for NP-HARD scheduling problems such as the current task scheduling problem. 
 
 
 
