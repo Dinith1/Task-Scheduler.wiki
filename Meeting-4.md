@@ -6,4 +6,4 @@
 - Created slides for presentation
 - Presentation prep
 - Decide between parallel or sequential for first implementation
-- Discussed algorithm details
+- Discussed algorithm details - Greedy algorithm as we only wanted a valid output first, rather than a optimal output
