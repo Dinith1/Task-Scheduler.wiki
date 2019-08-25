@@ -1,4 +1,4 @@
-# Our Team 🐶
+# Team Details 🐶
 
 - **Group Number:** `4`
 
