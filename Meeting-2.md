@@ -1,12 +1,12 @@
 # Meeting 2: 25/07/19
 
-- Finalised Team Name
+- Finalised Team Name: **MV-HARD**
 - Role Delegation
   - Agreed for Richard to be minute taker
 
 - Today’s Actions
   - Finalised comprehensive list of WBS tasks
-  - Finalisde time allocations for tasks
+  - Finalised time allocations for tasks
   - Split into subgroups for creating final versions of Plan tasks
     - **WBS**: Dinith and Vanessa
     - **Network**: Allen and Michelle
