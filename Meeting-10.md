@@ -7,7 +7,7 @@
 * Fix small tidbits such as command line messages to final impl.
 
 
-###Notes
+### Notes
 * Save time for code review at the end
 * Save time for testing at the end
 
