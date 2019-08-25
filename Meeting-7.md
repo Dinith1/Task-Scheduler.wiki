@@ -1,3 +1,5 @@
+# Meeting 7: 21/08/19
+
 ### Cost Function discussion
 * A* cost function quite difficult to implement - assigned to @Vanessa, @Allen, @Richard
 * Cost function helps reduce the search space while also producing a optimal output
