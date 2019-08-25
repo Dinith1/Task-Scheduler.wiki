@@ -15,6 +15,9 @@
   - Use JUnit
   - Good test names
   - Test code regularly, and before committing/merging
+  - Integration Tests
+  - Unit Tests
+
 
 - Build tools
   - Maven
@@ -33,5 +36,7 @@
   - Inputs/Outputs
   - TilesFX for visualisation
     - https://github.com/HanSolo/tilesfx
+  - A*, Branch And Bound
+  - Possible Greedy algorithm for first implementation
 
 
