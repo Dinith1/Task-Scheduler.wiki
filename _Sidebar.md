@@ -1,6 +1,7 @@
 ## Wiki Navigation
 
 - [Home](https://github.com/Dinith1/SE306.Project1/wiki)
+- [Team Details](https://github.com/Dinith1/SE306.Project1/wiki/MV-HARD)
 - [Meeting Minutes](https://github.com/Dinith1/SE306.Project1/wiki/Meeting-Minutes)
 - [Project Resources & Specifications](https://github.com/Dinith1/SE306.Project1/wiki/Project-Resources-&-Specifications)
 - **Conventions**
@@ -9,5 +10,6 @@
 - **Basic Implementation**
     - [Design Decisions and Implementations](https://github.com/Dinith1/SE306.Project1/wiki/Design-Decisions-and-Development-Findings)
 - **Optimal Implementation**
+    - [A* Algorithm Implementation](https://github.com/Dinith1/SE306.Project1/wiki/A*-Implementation-Algorithm)
     - [Pruning](https://github.com/Dinith1/SE306.Project1/wiki/Pruning)
 - [Algorithm Optimisations](https://github.com/Dinith1/SE306.Project1/wiki/Algorithm-Optimisations)
