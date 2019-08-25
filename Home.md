@@ -1,4 +1,4 @@
-Welcome to the SE306.Project1 wiki!
+Welcome to the **MV-HARD Task Scheduler** Wiki!
 
 # Our Team 🐶
 
