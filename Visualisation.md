@@ -16,7 +16,7 @@ Test driven approach - Isolated implementation allows to test each component sep
 Lets the user see what is the cause of if the algorithm runs slowly.
 
 ### Node and edges graph
-Need the user to easily visualize what is shown in the input dot files rather than having to open up the dot file.
+Need the user to easily visualize what is shown in the input dot files rather than having to open up the dot file. Non interactable because it would take cpu resources from the algorithm, which is the important part of the application. Also it would draw the user's attention away from the output, which is meant to be the more important component of the two.
 
 ### Final schedule
 Lets the user easily visualize what is outputted in the dot file rather than having to open up the dot file. 
