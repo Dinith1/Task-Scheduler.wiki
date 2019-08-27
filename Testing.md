@@ -22,7 +22,7 @@ The tests we ended up with were :
 
 ## OptimalityTest
 
-Tests for correct optimality (finishing time) of different structured graphs, ensuring that our implementation of the algorithm produced the correct optimal finishing time for EVERY type of graph
+Tests for correct optimality (finishing time) of different structured graphs, ensuring that our implementation of the algorithm produced the correct optimal finishing time for EVERY type of graph.
 
 ## CommandLineParserTest
 
@@ -30,4 +30,4 @@ Tests that ensured any correct/incorrect command line inputs were dealt with acc
 
 ## InputFileReaderTest
 
-Tests that the weights of nodes added is correct
+Tests that the weights of nodes added is correct, that the input file being parsed in, is being parsed correctly into our data structures.
