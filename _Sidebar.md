@@ -13,4 +13,5 @@
     - [A* Algorithm Implementation](https://github.com/Dinith1/SE306.Project1/wiki/A*-Implementation-Algorithm)
     - [Pruning](https://github.com/Dinith1/SE306.Project1/wiki/Pruning)
     - [Visualisation](https://github.com/Dinith1/SE306.Project1/wiki/Visualisation)
+    - [Parallelisation](https://github.com/Dinith1/SE306.Project1/wiki/Parallelisation)
 - [Algorithm Optimisations](https://github.com/Dinith1/SE306.Project1/wiki/Algorithm-Optimisations)
