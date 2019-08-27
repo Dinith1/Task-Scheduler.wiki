@@ -1,3 +1,5 @@
+# Visualisation
+
 ## MVC
 
 Code reuse - Separation of concern principle will provide code reusability as the design will have a proper domain model and business logic in its logical unit.
@@ -8,4 +10,10 @@ Layering - MVC forces to separate data access login for the other layers and var
 
 Test driven approach - Isolated implementation allows to test each component separately.
 
+## Components
 
+### CPU and memory usage monitors
+
+### Node and edges graph
+
+### Final schedule
