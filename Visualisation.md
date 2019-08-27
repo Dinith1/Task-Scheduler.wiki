@@ -13,7 +13,11 @@ Test driven approach - Isolated implementation allows to test each component sep
 ## Components
 
 ### CPU and memory usage monitors
+Lets the user see what is the cause of if the algorithm runs slowly.
 
 ### Node and edges graph
+Need the user to easily visualize what is shown in the input dot files rather than having to open up the dot file.
 
 ### Final schedule
+Lets the user easily visualize what is outputted in the dot file rather than having to open up the dot file. 
+Can visualize idle times, final times, which processors have more nodes scheduled to them.
