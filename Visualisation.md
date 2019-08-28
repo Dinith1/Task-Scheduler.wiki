@@ -1,5 +1,3 @@
-# Visualisation
-
 ## MVC
 
 Code reuse - Separation of concern principle will provide code reusability as the design will have a proper domain model and business logic in its logical unit.
