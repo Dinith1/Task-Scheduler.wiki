@@ -4,7 +4,6 @@ A* algorithm together with [Pruning](Optimal-Implementation/Pruning) was used to
 
 ```
 PsuedoCode
-```
 OPEN is a priority queue where ordered by Heuristic
 ```
 OPEN ← initialise -> Put first node in partial schedule and add to OPEN 
