@@ -43,4 +43,4 @@ This idle time cost function is denoted by the equation below:
 
 Using these three heuristic functions, the maximum of these values are taken in order to obtain an _underestimate_ of the finishing scheduling time. The priority queue will be sorted in accordance with each partial schedule's cost functions, as explained in the [Algorithms](https://github.com/Dinith1/SE306.Project1/wiki/A*-Implementation-Algorithm) section of the wiki.
 
-> costFunction<sub>partialSchedule</sub>(s) = max{f<sub>BL</sub>(s), f<sub>DRT</sub>(s), f<sub>idle-time</sub>(s)}
+`costFunction<sub>partialSchedule</sub>(s) = max{f<sub>BL</sub>(s), f<sub>DRT</sub>(s), f<sub>idle-time</sub>(s)}`
