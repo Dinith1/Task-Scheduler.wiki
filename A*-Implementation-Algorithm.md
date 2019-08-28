@@ -1,6 +1,6 @@
 # A* Algorithm
 
-A* algorithm together with [Pruning](Optimal-Implementation/Pruning) was used to find the optimal schedule in the NP-Hard problem. This algorithm used [Heuristics](Heuristic-Function) to exhaust the search space until an optimal schedule was found. Each new partial schedule created by the algorithm was iteratively extended and then ordered according to the heuristic. A fully optimal schedule is found when the head of the queue contains a schedule that includes all tasks. _see pseudocode for details_
+A* algorithm together with [Pruning](Optimal-Implementation/Pruning) was used to find the optimal schedule in the NP-Hard problem. This algorithm used [Heuristics](Heuristic-Functions) to exhaust the search space until an optimal schedule was found. Each new partial schedule created by the algorithm was iteratively extended and then ordered according to the heuristic. A fully optimal schedule is found when the head of the queue contains a schedule that includes all tasks. _see pseudocode for details_
 
 ```
 PsuedoCode
