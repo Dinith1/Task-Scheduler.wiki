@@ -8,6 +8,8 @@ Layering - MVC forces to separate data access login for the other layers and var
 
 Test driven approach - Isolated implementation allows to test each component separately.
 
+Simultaneous development - Because MVC decouples the various components of an application, we are able to work in parallel on different components without affecting or blocking one another.
+
 ## Components
 
 ### CPU and memory usage monitors
