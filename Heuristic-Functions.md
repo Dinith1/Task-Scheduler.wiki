@@ -14,8 +14,11 @@ This function is based on tasks that have already been scheduled. The bottom lev
 
 > f<sub>BL</sub>(s) = max<sub>n∈partialSchedule</sub>{t<sub>s</sub>(n) + bl<sub>w</sub>(n)}
 
-where t<sub>s</sub>(n) is 
+where t<sub>s</sub>(n) is the starting time of node _n_ that is the newest node being scheduled.
 
 ### 2. Data Ready Time
+
+This function acknowledges the potential nodes that are left to be scheduled.
+
 
 ### 3. Idle Time
