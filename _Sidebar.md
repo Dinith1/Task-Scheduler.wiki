@@ -15,4 +15,5 @@
     - [Visualisation](https://github.com/Dinith1/SE306.Project1/wiki/Visualisation)
     - [Parallelisation](https://github.com/Dinith1/SE306.Project1/wiki/Parallelisation)
     - [Testing](https://github.com/Dinith1/SE306.Project1/wiki/Testing)
+    - [Command Line Parsing](https://github.com/Dinith1/SE306.Project1/wiki/Command-Line-Parsing)
 - [Algorithm Optimisations](https://github.com/Dinith1/SE306.Project1/wiki/Algorithm-Optimisations)
