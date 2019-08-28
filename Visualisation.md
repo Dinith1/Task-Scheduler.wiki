@@ -21,3 +21,6 @@ Need the user to easily visualize what is shown in the input dot files rather th
 ### Final schedule
 Lets the user easily visualize what is outputted in the dot file rather than having to open up the dot file. 
 Can visualize idle times, final times, which processors have more nodes scheduled to them.
+
+### Start button
+Make a start button rather than automatically starting the application on launch. This is because it lets the user decide exactly when they want to start running the algorithm, lets them get set up. Otherwise, the time to run the algorithm would not be accurate if cpu resources are used in opening the GUI.
