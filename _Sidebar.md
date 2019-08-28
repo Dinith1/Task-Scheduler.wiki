@@ -11,6 +11,7 @@
     - [Design Decisions and Implementations](https://github.com/Dinith1/SE306.Project1/wiki/Design-Decisions-and-Development-Findings)
 - **Optimal Implementation**
     - [A* Algorithm Implementation](https://github.com/Dinith1/SE306.Project1/wiki/A*-Implementation-Algorithm)
+    - [Heuristic Functions](https://github.com/Dinith1/SE306.Project1/wiki/Heuristic-Functions)
     - [Pruning](https://github.com/Dinith1/SE306.Project1/wiki/Pruning)
     - [Visualisation](https://github.com/Dinith1/SE306.Project1/wiki/Visualisation)
     - [Parallelisation](https://github.com/Dinith1/SE306.Project1/wiki/Parallelisation)
