@@ -1,7 +1,11 @@
 ### Pruning
 * Pruning was used to reduce the search space of partial schedules, reducing memory consumption and speeding up execution time as less schedules have to be explored by the algorithm.
 
-Three pruning techniques were used:
+Four pruning techniques were used:
+1. Duplicate Detection
+2. Processor Normalisation
+3. Identical Tasks
+4. Fixed Task Ordering
 
 ### Duplicate Detection
 Duplicate partial schedules occur when taking into consideration the order of scheduling each task. However, this does not matter as the partial schedules will be equivalent in state, and this will unnecessarily expand the search state.
@@ -20,3 +24,7 @@ Identical tasks are represented in our implementation as identical nodes where t
 - Same children nodes
 - Same incoming edge weights
 - Same outgoing edge weights
+
+As the nodes are all identical, the ordering of the identical nodes does not matter. By chaining these identical nodes, this means the search space is greatly reduced.
+
+### Fixed Task Ordering
