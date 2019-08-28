@@ -4,7 +4,7 @@
 - Created a InputFileReader class to parse the relevant node and edge information from the .dot file into their respective objects
 - Adds each node/task into a Queue, and each edge into a ArrayList
 - Every time an edge is added, we reference the relevant nodes that edge is attached to. This allows for greater flexibility as we can see what all the outgoing or incoming edges from Node A are. 
-- Regex is the main form of parsing and separating unwanted information
+- Regex is the main form of parsing and separating unwanted information.
 
 ## Output File
 - Line as an inner class because no other class is ever gonna use it, more logical to embed the 'helper class'. It also increases encapsulation. It is a private class, other classes do not worry about it and can not modify it.
@@ -13,8 +13,9 @@
 - Originally thought that ordering was to be the same as the input file, so a list of line information is stored, used to print to order.
 
 ## Node and Edge Classes
-- Created these objects to represent tasks to be scheduled
-- Didn't include start and end times for nodes as the Processor concerns these
+- Created these objects to represent tasks to be scheduled.
+- Didn't include start and end times for nodes as the Processor concerns these.
+> These two classes were eventually removed and replaced with HashMaps and int arrays to increase performance/reduce memory usage.
 
 ## Greedy Algorithm
 - Used a greedy algorithm as Milestone 1 required a valid schedule, not an optimal schedule
