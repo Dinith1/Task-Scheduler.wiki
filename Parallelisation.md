@@ -1,6 +1,8 @@
 # Parallelisation
 ## Implementation
 - Used `newWorkStealingPool(<no. of cores>)` to set ExecutorService in PartialSchedule class.
+  - This means threads can 'steal' work from other threads.
+     - e.g. If a thread spawns new subtasks, it can't do all at once, so the free thread steals some, decreasing overall computation time.
 - Number of cores passed as input to `aStarAlgorithm()` function.
 - This calls `chooseExpanstionAlgorithm()` function, which carries out node expansion.
   - If there's more than one core:
