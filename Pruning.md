@@ -1,7 +1,7 @@
 ### Pruning
 Pruning was used to reduce the search space of partial schedules, reducing memory consumption and speeding up execution time as fewer schedules have to be explored by the algorithm.
 
-Four pruning techniques were used:
+Three pruning techniques were used:
 1. Duplicate Detection
 2. Processor Normalisation
 3. Identical Tasks
