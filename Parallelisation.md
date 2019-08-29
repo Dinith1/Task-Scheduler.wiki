@@ -4,7 +4,7 @@
   - This means threads can 'steal' work from other threads.
      - e.g. If a thread spawns new subtasks, it can't do all at once, so the free thread steals some, decreasing overall computation time.
 - Number of cores passed as input to `aStarAlgorithm()` function.
-- This calls `chooseExpanstionAlgorithm()` function, which carries out node expansion.
+- This calls `chooseExpansionAlgorithm()` function, which carries out node expansion.
   - If there's more than one core:
     - An ArrayList containing `Callable` HashSets of PartialSchedules is used to indicate the function calls to be done on the new threads.
     - Every node's expansion using the `expandNewStatesParallel()` method is added to the list of tasks.
@@ -23,4 +23,4 @@
 
 ## Hindsight
 - Shouldn't have called `newWorkStealingPool()` if number of cores was one, as it comes with an overhead.
-  - This method will create a threadpool with a single thread, which is unnecessary, considering the calling thread would be the only one used. 
+  - This method will create a thread pool with a single thread, which is unnecessary, considering the calling thread would be the only one used. 
